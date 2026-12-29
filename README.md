@@ -1,5 +1,7 @@
 # CloudSense
 
+**Live demo:** [cloud-sense-v1.vercel.app](https://cloud-sense-v1.vercel.app/)
+
 CloudSense is a FinOps-focused cloud cost intelligence platform for tracking AWS spend, detecting anomalies, forecasting future cost trends, and surfacing optimization opportunities through an interactive dashboard.
 
 ## Overview
